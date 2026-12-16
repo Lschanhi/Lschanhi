@@ -1,43 +1,52 @@
 # Olá, eu sou Lucas Soler Chanhi! 👋
 
-### Estudante de Desenvolvimento de Sistemas | Entusiasta C# & .NET
+**Técnico em Desenvolvimento de Sistemas | Suporte Técnico e Infraestrutura | C# e .NET**
 
-Sou um desenvolvedor em formação apaixonado por criar soluções web e mobile. Atualmente estou focado no ecossistema Microsoft (.NET) e estudando arquitetura de software enquanto desenvolvo meu TCC.
+Sou formado como Técnico em Desenvolvimento de Sistemas pela ETEC. Tenho experiência com atendimento ao público e interesse em resolver problemas de tecnologia, tanto no suporte ao usuário quanto no desenvolvimento de aplicações. Busco oportunidades de entrada em TI, em São Paulo e região.
 
----
+## 🛠️ Conhecimentos técnicos
 
-### 🚀 O que estou fazendo agora
-- 🎓 Cursando **Técnico em Desenvolvimento de Sistemas** na ETEC.
-- 🛍️ Trabalhando no **OmniMarket**, uma plataforma de e-commerce P2P desenvolvida com **.NET MAUI** (Mobile) e **ASP.NET Core** (Backend).
-- ☁️ Explorando serviços de nuvem no **Microsoft Azure** (App Services, SQL Database).
+| Desenvolvimento | Suporte e infraestrutura |
+| --- | --- |
+| C#, ASP.NET Core, .NET MAUI | Windows e Linux |
+| React, TypeScript, JavaScript, HTML e CSS | Hardware, software e troubleshooting |
+| SQL Server, SQL e Entity Framework Core | Fundamentos de TCP/IP, DNS, DHCP e redes |
+| Git, GitHub, APIs REST e testes | Atendimento ao usuário e fundamentos de domínio Windows |
+| Noções de Azure e GitHub Actions | Interesse em monitoramento e administração de sistemas |
 
----
+## 📂 Portfólio
 
-### 🛠️ Minha Caixa de Ferramentas
-**Backend & Mobile**
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+### Projeto principal • OmniMarket
 
-**Frontend & Web**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[**OmniMarket — TCC**](https://github.com/Lschanhi/Omnimarket) é um marketplace desenvolvido em equipe durante o curso técnico, com API em ASP.NET Core, interface React/TypeScript, SQL Server, documentação e automação de deploy.
 
-**Ferramentas**
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+[Backend separado](https://github.com/Lschanhi/Omni-Api) · [Frontend separado](https://github.com/Lschanhi/Omni-Web) · [Outra versão da API](https://github.com/Lschanhi/Api-Omni) · [Arquitetura](https://github.com/Lschanhi/Omnimarket/blob/main/docs/ARQUITETURA.md) · [Plano de testes](https://github.com/Lschanhi/Omnimarket/blob/main/docs/PLANO_DE_TESTE.md)
 
----
+### Desenvolvimento e qualidade
 
-### 📊 Estatísticas do GitHub
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=Lschanhi&show_icons=true&theme=dracula)
-![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Lschanhi&layout=compact&theme=dracula)
+| Projeto | O que demonstra |
+| --- | --- |
+| [AppRpgApi](https://github.com/Lschanhi/AppRpgApi) | Aplicativo .NET MAUI, MVVM e consumo de API REST |
+| [Projeto-Linktree](https://github.com/Lschanhi/Projeto-Linktree) | Interface web em React e TypeScript |
+| [AppBindingCommands](https://github.com/Lschanhi/AppBindingCommands) | Data binding, comandos e ViewModel em .NET MAUI |
+| [Teste-LinkTree](https://github.com/Lschanhi/Teste-LinkTree) | Testes com Vitest e Testing Library |
+| [Aula-02-06-DS](https://github.com/Lschanhi/Aula-02-06-DS) | Automação de testes E2E com Playwright |
+| [Prova-final-DS](https://github.com/Lschanhi/Prova-final-DS) | Exercício acadêmico de testes E2E |
 
----
+### Estudos
 
-### 📫 Vamos conectar?
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([LINK_DO_SEU_LINKEDIN](https://www.linkedin.com/in/lschanhi/))
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](lschanhi@outlook.com)
+- [ETEC-HAS](https://github.com/Lschanhi/ETEC-HAS) — atividades das disciplinas de desenvolvimento, Java, mobile e web.
+- [Aula-JavaScript](https://github.com/Lschanhi/Aula-JavaScript) — coleção de exercícios em Java e orientação a objetos (nome original do repositório).
 
+## 🎯 Áreas de interesse
+
+- Help Desk, Service Desk, suporte técnico e infraestrutura.
+- Redes, sistemas operacionais e monitoramento.
+- Desenvolvimento backend C#/.NET e integração de sistemas.
+- Qualidade de software, documentação e automação.
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/lschanhi/) · [E-mail](mailto:lschanhi@outlook.com)
+
+São Paulo – SP, Brasil
